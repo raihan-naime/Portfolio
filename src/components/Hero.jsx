@@ -147,13 +147,16 @@ const Hero = () => {
                     .scrollIntoView({ behavior: "smooth" })
                 }
               >
-                Hire Me
+                <a className=" py-2 px-3" href="#contact">Hire Me</a>
               </Button>
               <Button
                 variant="outline"
-                onClick={() => window.open("#", "_blank")}
+                href="#projects"
+                // onClick={() => window.open("projects", "_blank")}
               >
-                Download Resume <FaDownload className="ml-2" />
+                <a className=" py-2 px-5" href="#projects"> Resume</a>
+                 
+                  {/* <FaDownload className="ml-2" /> */}
               </Button>
             </motion.div>
           </motion.div>
