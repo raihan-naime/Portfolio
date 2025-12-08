@@ -8,9 +8,9 @@ const About = () => {
     // };
 
     const stats = [
-        { label: 'Experience', value: '1+ Years' },
+        { label: 'Fresher', value: 'Learner' },
         { label: 'Projects', value: '10+' },
-        { label: 'Clients', value: '5+' },
+        { label: 'Fresher', value: 'No Clients' },
     ];
 
     return (

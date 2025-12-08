@@ -183,7 +183,7 @@ const Hero = () => {
                 <img
                   src="https://i.ibb.co/yck9cQbz/updated-profile-removebg-preview.png"
                   alt="Raihan Naime"
-                  className="w-full h-full object-contain"
+                  className="w-full h-full rounded-full object-contain"
                   onError={(e) => {
                     e.target.onerror = null;
                     e.target.src =

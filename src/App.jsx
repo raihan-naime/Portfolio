@@ -20,7 +20,7 @@ function App() {
         <Services />
         <Skills />
         <Projects />
-        <Testimonials />
+        {/* <Testimonials /> */}
         <Education />
         <Contact />
       </main>
