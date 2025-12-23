@@ -17,9 +17,20 @@ const Projects = () => {
 
     const projects = [
         {
+            title: 'City Guide',
+            description: 'a social issue reporting platform where users can report and view issues in their city. Features include issue submission, upvoting, and comment sections.',
+            tags: ['React', 'Firebase', 'Tailwind', 'Node.js', 'Express', 'tanstack-query', 'react-hook-form', 'axios', ],
+            links: {
+                live: 'https://cityguard-client.web.app/',
+                client: 'https://github.com/raihan-naime/City-Guard-Client.git',
+                server: 'https://github.com/raihan-naime/City-Guard-Server.git'
+            },
+            gradient: 'linear-gradient(135deg, #00f2ff 0%, #0078ff 100%)'
+        },
+        {
             title: 'KindPlate',
             description: 'A web platform that connects people willing to share food with those in need. Features request/donate functionality and secure Firebase authentication.',
-            tags: ['React', 'Firebase', 'Tailwind'],
+            tags: ['React', 'Firebase', 'Tailwind', 'Node.js', 'Express' ],
             links: {
                 live: 'https://kindplate-fe65e.firebaseapp.com/',
                 client: 'https://github.com/raihan-naime/KindPlate-Client',
@@ -30,25 +41,15 @@ const Projects = () => {
         {
             title: 'Hero Apps',
             description: 'A platform to browse, search, and install useful applications with a modern UI. Includes install tracking via LocalStorage.',
-            tags: ['React', 'MongoDB', 'Node.js'],
+            tags: ['React', 'MongoDB', 'Node.js', 'Express', 'Tailwind', 'axios'],
              links: {
                 live: 'https://hero-apps-9510e.web.app/',
                 client: 'https://github.com/raihan-naime/Hero-Apps-Client.git',
                 server: 'https://github.com/raihan-naime/Hero-Apps-Server.git'
             },
             gradient: 'linear-gradient(135deg, #bc13fe 0%, #6a00ff 100%)'
-        },
-        // {
-        //     title: 'KindPlate',
-        //     description: 'A web platform that connects people willing to share food with those in need. Features request/donate functionality and secure Firebase authentication.',
-        //     tags: ['React', 'Firebase', 'Tailwind'],
-        //     links: {
-        //         live: 'https://kindplate-fe65e.firebaseapp.com/',
-        //         client: 'https://github.com/raihan-naime/KindPlate-Client',
-        //         server: 'https://github.com/raihan-naime/KindPlate-Server'
-        //     },
-        //     gradient: 'linear-gradient(135deg, #00f2ff 0%, #0078ff 100%)'
-        // }
+        }
+        
     ];
 
     return (
